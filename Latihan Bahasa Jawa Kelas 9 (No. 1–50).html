@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan Bahasa Jawa Kelas 9 (No. 1–50)</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--tx:#2a2622;--mut:#6d655c;--ac:#8a4b2a;--ok:#2f7d4f;--no:#b3392f;--bd:#e4ddd2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1a17;--card:#272320;--tx:#f0ebe3;--mut:#a89f93;--ac:#e0a070;--ok:#6fcf97;--no:#f08a80;--bd:#3d3730}}
+:root[data-theme="dark"]{--bg:#1d1a17;--card:#272320;--tx:#f0ebe3;--mut:#a89f93;--ac:#e0a070;--ok:#6fcf97;--no:#f08a80;--bd:#3d3730}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:1.3rem;margin:8px 0 4px}
+h2{font-size:1.05rem;color:var(--ac);margin:28px 0 4px}
+p.s{color:var(--mut);margin:0 0 8px;font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:10px 0}
+.q{margin:0 0 10px}
+input[type=text],textarea,select{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:9px;box-sizing:border-box}
+input[type=text],textarea{width:100%}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;background:var(--ac);color:var(--bg);border:0;border-radius:8px;padding:9px 16px;margin-top:8px;cursor:pointer}
+button.g{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+button.op{display:block;width:100%;text-align:left;background:var(--bg);color:var(--tx);border:1px solid var(--bd);margin:6px 0 0;padding:10px}
+button.op.ok{border-color:var(--ok);background:rgba(47,125,79,.15)}
+button.op.no{border-color:var(--no);background:rgba(179,57,47,.15)}
+label.ck{display:block;margin:6px 0}
+.row{display:flex;gap:8px;align-items:center;margin:6px 0}
+.row span{flex:1}
+.fb{margin-top:8px;font-size:.92rem}
+.ok{color:var(--ok)}.no{color:var(--no)}
+.key{background:var(--bg);border-left:3px solid var(--ac);padding:8px 10px;margin-top:8px;border-radius:4px;font-size:.92rem;white-space:pre-line}
+.opts{color:var(--mut);font-size:.92rem;margin:6px 0}
+#score{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;font-size:.9rem;color:var(--mut);z-index:5}
+</style>
+</head>
+<body>
+<main>
+<h1>Latihan Bahasa Jawa Kelas 9</h1>
+<p class="s">Soal no. 1–50 sesuai kisi-kisi.</p>
+<div id="score"></div>
+<div id="app"></div>
+</main>
+<script>
+var L=["definisi umum","deskripsi bagian","deskripsi manfaat","dudutan"];
+var PG=[
+["Teks laporan hasil observasi (LHO) adalah teks yang...",["menceritakan pengalaman pribadi secara bebas","berisi perintah kepada orang lain","menyampaikan informasi berdasarkan pengamatan terhadap objek secara jelas dan faktual","berisi penghormatan kepada hadirin"],2],
+["Bagian LHO yang berisi pengenalan atau penjelasan umum mengenai objek yang diamati disebut...",L,0],
+["\u201cTanduran gedhang nduweni oyod, bonggol, gedebog, godhong, lan tandhan. Godhonge amba lan dawa, dene gedeboge kasusun saka pelepah sing kandel.\u201d<br>Paragraf tersebut termasuk bagian...",L,1],
+["\u201cGedebog gedhang bisa dienggo pakan ternak, dene godhonge kanggo mbungkus panganan.\u201d<br>Paragraf tersebut termasuk bagian...",L,2],
+["\u201cDadi, sampah plastik kudu dikurangi supaya lingkungan tetep resik lan sehat.\u201d<br>Kalimat tersebut merupakan bagian...",L,3],
+["\u201cTeknologi yaiku piranti lan cara sing digawe manungsa kanggo nggampangake gaweyane.\u201d<br>Paragraf tersebut paling tepat menjadi bagian...",L,0],
+["Urutan struktur teks LHO yang benar adalah...",["deskripsi bagian \u2013 definisi umum \u2013 dudutan \u2013 deskripsi manfaat","definisi umum \u2013 deskripsi bagian \u2013 deskripsi manfaat \u2013 dudutan","definisi umum \u2013 deskripsi manfaat \u2013 deskripsi bagian \u2013 dudutan","dudutan \u2013 definisi umum \u2013 deskripsi bagian \u2013 deskripsi manfaat"],1],
+["\u201cSekolahku nduwe perpustakaan sing jembar.\u201d Kalimat tersebut termasuk ukara...",["pakon","panguwuh","andharan","tanggap"],2],
+["Kalimat berikut yang termasuk ukara pakon adalah...",["Gawanen buku iki menyang perpustakaan!","Buku iki dienggo Rina.","Aku ora gawa buku.","Perpustakaane resik banget."],0],
+["Menurut kisi-kisi, ukara yang menyatakan keadaan atau tanggapan terhadap suatu hal disebut ukara...",["pakon","lamba","camboran","tanggap"],3],
+["Kalimat \u201cWadhuh, bukuku ilang!\u201d termasuk ukara...",["andharan","panguwuh","pakon","lamba"],1],
+["Kalimat yang subjeknya melakukan suatu tindakan (kalimat aktif) disebut ukara...",["tanduk","camboran","panguwuh","pakon"],0],
+["Kalimat sederhana yang terdiri atas satu klausa atau satu pokok pernyataan disebut ukara...",["camboran","tanggap","panguwuh","lamba"],3],
+["Kalimat \u201cBapak lunga menyang sawah, dene Ibu ana pasar.\u201d termasuk ukara...",["lamba","pakon","camboran","panguwuh"],2],
+["Ragam ngoko digunakan untuk...",["berbicara kepada orang yang sangat dihormati","teman sebaya atau orang yang sudah akrab dalam suasana santai","berbicara kepada kepala desa dalam acara resmi","menyampaikan pidato di depan hadirin"],1],
+["Kata ganti orang \u201ckowe\u201d termasuk ragam...",["ngoko","krama lugu","krama alus","bukan salah satunya"],0],
+["Kelompok kata yang termasuk krama lugu adalah...",["aku, kowe, mulih, mangan","panjenengan, punapa, mundhut","kula, mboten, menawi, mbeta","kula, panjenengan, kondur"],2],
+["Kelompok kata yang termasuk krama alus adalah...",["aku, kowe, mulih","kula, mboten, menawi","kowe, mangan, mulih","panjenengan, punapa, mundhut"],3],
+["Kata \u201cmulih\u201d dalam krama alus untuk orang yang dihormati adalah...",["mbeta","kondur","mundhut","menawi"],1],
+["Kalimat \u201cBapak arep mulih saka kantor.\u201d jika diubah ke krama alus dengan makna tetap menjadi...",["Bapak arep kondur saka kantor.","Bapak badhe mulih saking kantor.","Bapak badhe kondur saking kantor.","Kula badhe kondur saking kantor."],2],
+["Tujuan laporan kegiatan adalah...",["menjadi bukti pelaksanaan sekaligus bentuk pertanggungjawaban","mengajak orang lain melakukan sesuatu","memandu jalannya acara","menyampaikan doa dan harapan"],0],
+["Bagian pendahuluan (pembuka) laporan kegiatan memuat...",["jumlah peserta dan pendamping","hari dan tanggal kegiatan","kesimpulan dan saran","latar belakang atau alasan kegiatan serta tujuan kegiatan"],3],
+["\u201cKarya wisata dianakake dina Setu, 15 November 2026, ing Kawah Ijen. Kegiyatan iki dilututi 120 siswa kelas 9 lan didampingi 8 guru.\u201d<br>Kutipan tersebut termasuk bagian...",["pendahuluan","isi","penutup","salam pembuka"],1],
+["\u201cKarya wisata ing Museum Brawijaya nambah kawruh siswa babagan sejarah. Kajaba iku, kegiyatan sing padha becik dianakake maneh ing taun ngarep.\u201d<br>Kutipan tersebut termasuk bagian...",["pendahuluan","isi","penutup","definisi umum"],2],
+["Susunan informasi laporan karya wisata (misalnya ke Lawang Sewu atau Gunung Bromo) harus ditulis secara logis dan sistematis dengan menjelaskan...",["apa kegiatannya, kapan dilaksanakan, tujuan kegiatan, dan siapa pesertanya","hanya nama tempat wisata","hanya saran untuk kegiatan berikutnya","hanya doa dan harapan"],0],
+["Bagian pidato yang berfungsi mengawali pidato adalah salam pembuka. Contoh salam pembuka yang tepat adalah...",["Matur nuwun, mugi Gusti paring berkah.","Para rawuh ingkang kula hurmati...","Muga-muga para lulusan bisa nggayuh cita-cita.","Assalamualaikum warahmatullahi wabarakatuh."],3],
+["Bagian pidato yang berisi penghormatan kepada hadirin, ucapan syukur, dan pengantar topik disebut...",["salam pembuka","purwaka (pembukaan)","pangarep-arep","panutup"],1],
+["\u201cMuga-muga kanca-kanca kelas 9 bisa nggayuh cita-cita lan dadi wong sing migunani kanggo bangsa.\u201d<br>Kutipan pidato perpisahan tersebut termasuk bagian...",["salam pembuka","purwaka","pangarep-arep","panutup"],2],
+["Bagian pidato yang berisi ucapan terima kasih, permohonan maaf, dan salam penutup disebut...",["panutup (penutup)","isi","purwaka","pangarep-arep"],0],
+["Tugas pranatacara (pembawa acara) adalah...",["menyampaikan pokok pembahasan pidato secara panjang","memandu jalannya acara dari awal hingga akhir","membuat laporan hasil observasi","menulis aksara rekan"],1]
+];
+var BS=["Benar","Salah"];
+var KX=[
+{n:31,q:"Pilih semua bagian yang termasuk struktur teks LHO!",o:["definisi umum","deskripsi bagian","salam pembuka","dudutan","purwaka"],a:[0,1,3]},
+{n:32,q:"Tentukan Benar atau Salah!",r:["Ukara pakon berisi perintah atau meminta seseorang melakukan sesuatu.","Ukara tanduk adalah kalimat aktif.","Ukara lamba terdiri atas dua klausa atau lebih.","Ukara camboran adalah kalimat majemuk."],o:BS,a:[0,0,1,0]},
+{n:33,q:"Pilih semua kata yang termasuk ragam ngoko!",o:["aku","kowe","panjenengan","mulih","punapa"],a:[0,1,3]},
+{n:34,q:"Pilih semua informasi yang termasuk bagian isi laporan kegiatan!",o:["nama kegiatan","hari/tanggal dan tempat","salam pembuka","jumlah peserta dan pendamping","salam penutup pidato"],a:[0,1,3]},
+{n:35,q:"Tentukan Benar atau Salah!",r:["Pangarep-arep berisi doa, harapan, atau cita-cita yang diinginkan.","Purwaka berisi penghormatan kepada hadirin, ucapan syukur, dan pengantar topik.","Pranatacara hanya bertugas menyampaikan isi pidato secara rinci.","Salam pembuka digunakan untuk mengawali pidato."],o:BS,a:[0,0,1,0]},
+{n:36,q:"Tentukan Benar atau Salah!",r:["Aksara rekan adalah aksara tambahan untuk mewakili bunyi tertentu yang tidak ada pada aksara Jawa dasar.","Angka Jawa \ua9d1\ua9d5 dibaca sewelas.","Angka Jawa \ua9d2\ua9d0 dibaca rong puluh.","Aksara rekan tidak berkaitan dengan bunyi f, z, dan kh."],o:BS,a:[0,1,0,1]}
+];
+var MJ=[
+{n:37,q:"Pasangkan jenis ukara dengan cirinya!",r:["Ukara andharan","Ukara pakon","Ukara panguwuh","Ukara lamba"],o:["berisi informasi atau penjelasan","berisi perintah","seruan untuk mengungkapkan perasaan, misalnya terkejut atau kecewa","kalimat sederhana yang terdiri atas satu klausa"],a:[0,1,2,3]},
+{n:38,q:"Pasangkan kata dengan ragam unggah-ungguh basanya!",r:["aku","kula","panjenengan","mulih"],o:["ngoko","krama lugu","krama alus"],a:[0,1,2,0]},
+{n:39,q:"Pasangkan bagian pidato dengan fungsinya!",r:["salam pembuka","purwaka","pangarep-arep","panutup"],o:["berisi doa, harapan, atau cita-cita","mengawali pidato","penghormatan kepada hadirin, ucapan syukur, dan pengantar topik","mengakhiri pidato dengan terima kasih, permohonan maaf, dan salam penutup"],a:[1,2,0,3]},
+{n:40,q:"Pasangkan istilah dengan pengertiannya!",r:["Pranatacara","Pidato","Laporan kegiatan","Teks LHO"],o:["penyampaian gagasan atau informasi kepada orang banyak dalam suatu acara","pemandu jalannya acara dari awal hingga akhir","tulisan yang menjelaskan kegiatan yang telah dilaksanakan, sebagai bukti dan pertanggungjawaban","teks informasi berdasarkan pengamatan objek secara jelas dan faktual"],a:[1,0,2,3]}
+];
+var norm=function(s){return s.toLowerCase().replace(/[-\u2013]/g," ").replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();};
+var I=[
+{n:41,q:"Bagian pidato yang berisi doa, harapan, atau cita-cita yang diinginkan disebut ......",a:["pangarep arep"],k:"pangarep-arep"},
+{n:42,q:"Ragam unggah-ungguh basa yang dipakai untuk teman sebaya atau orang akrab dalam suasana santai adalah ......",a:["ngoko"],k:"ngoko"},
+{n:43,q:"Bagian akhir laporan kegiatan yang berisi kesimpulan atau hasil kegiatan dan saran untuk kegiatan selanjutnya disebut ......",a:["penutup","panutup"],k:"penutup"},
+{n:44,q:"Kalimat \u201cWadhuh, dompetku ilang!\u201d termasuk ukara ......",a:["panguwuh","pangguwuh","ukara panguwuh"],k:"panguwuh"},
+{n:45,q:"Angka Jawa \ua9d2\ua9d0 dibaca ......",a:["rong puluh","rongpuluh"],k:"rong puluh"}
+];
+var U=[
+{n:46,q:"Teks LHO tentang sampah plastik disusun dari empat bagian. Sebutkan keempat bagian itu dan jelaskan isi tiap bagian!",k:["definisi umum","deskripsi bagian","deskripsi manfaat","dudutan"],a:"1. Definisi umum: pengenalan atau penjelasan umum tentang sampah plastik.\n2. Deskripsi bagian: ciri, jenis, atau keadaan sampah plastik secara rinci.\n3. Deskripsi manfaat: kegunaan atau manfaat objek.\n4. Dudutan/kesimpulan: merangkum isi pembahasan."},
+{n:47,q:"Bedakan ukara tanduk, ukara lamba, dan ukara camboran, lalu beri satu contoh kalimat untuk masing-masing!",k:["aktif","satu klausa","dua klausa","majemuk"],a:"Ukara tanduk: kalimat aktif, subjek melakukan tindakan. Contoh: Ibu nggodhog banyu.\nUkara lamba: kalimat sederhana, satu klausa. Contoh: Adhiku sinau.\nUkara camboran: kalimat majemuk, dua klausa atau lebih. Contoh: Bapak lunga menyang sawah, dene Ibu ana pasar."},
+{n:48,q:"a. Ubahlah \u201cAku ora mulih.\u201d menjadi krama lugu.<br>b. Ubahlah \u201cKowe wis mangan?\u201d menjadi krama alus.<br>Tulis kedua jawaban dengan makna tetap.",k:["kula","mboten","panjenengan","sampun","nedha"],a:"a. Kula mboten wangsul.\nb. Panjenengan sampun nedha?\n(Krama lugu memakai kula dan mboten; krama alus memakai panjenengan dan kata yang menghormati lawan bicara.)"},
+{n:49,q:"Susunlah kerangka laporan karya wisata ke Sumber Maron: tulis isi pendahuluan, isi, dan penutup!",k:["latar belakang","tujuan","hari","tempat","peserta","pendamping","kesimpulan","saran"],a:"Pendahuluan: latar belakang atau alasan kegiatan serta tujuan kegiatan.\nIsi: nama kegiatan, hari/tanggal, tempat, jumlah peserta, pendamping, dan pelaksanaan kegiatan.\nPenutup: kesimpulan atau hasil kegiatan dan saran untuk kegiatan selanjutnya.\nInformasi ditulis logis dan sistematis: apa kegiatannya, kapan, tujuannya, dan siapa pesertanya."},
+{n:50,q:"Kamu diminta berpidato pada peringatan Hari Kartini. Sebutkan bagian-bagian pidato dari awal sampai akhir, lalu tulis satu contoh kalimat untuk tiap bagian!",k:["salam pembuka","purwaka","isi","pangarep","panutup"],a:"1. Salam pembuka. Contoh: Assalamualaikum warahmatullahi wabarakatuh.\n2. Purwaka: penghormatan kepada hadirin, ucapan syukur, pengantar topik. Contoh: Para rawuh ingkang kula hurmati...\n3. Isi: pokok pesan tentang perjuangan R.A. Kartini.\n4. Pangarep-arep: doa dan harapan. Contoh: Muga-muga kita bisa nerusake perjuangane.\n5. Panutup: terima kasih, permohonan maaf, salam penutup. Contoh: Matur nuwun, nyuwun pangapunten, wassalamualaikum."}
+];
+var res={},TOTAL=PG.length+KX.length+MJ.length+I.length;
+var app=document.getElementById("app");
+function upd(){var c=0,t=0;for(var k in res){t++;if(res[k])c++;}
+ document.getElementById("score").textContent="Benar: "+c+" / "+TOTAL+" (soal pilihan, jodoh, isian) \u2022 terjawab: "+t;}
+function H(t,s){var d=document.createElement("div");d.innerHTML='<h2>'+t+'</h2><p class="s">'+s+'</p>';app.appendChild(d);}
+function C(n,q){var d=document.createElement("div");d.className="card";d.innerHTML='<p class="q"><b>'+n+'.</b> '+q+'</p>';app.appendChild(d);return d;}
+function letter(i){return String.fromCharCode(65+i);}
+H("Pilihan Ganda (1\u201330)","Ketuk satu jawaban.");
+PG.forEach(function(x,i){
+ var n=i+1,d=C(n,x[0]),bs=[];
+ x[1].forEach(function(t,j){
+  var b=document.createElement("button");b.className="op";b.textContent=letter(j)+". "+t;bs.push(b);d.appendChild(b);
+  b.onclick=function(){
+   bs.forEach(function(z,k){z.disabled=true;if(k===x[2])z.classList.add("ok");});
+   if(j!==x[2])b.classList.add("no");
+   res[n]=(j===x[2]);upd();
+  };
+ });
+});
+H("Pilihan Ganda Kompleks (31\u201336)","Pilih semua jawaban benar, atau tentukan Benar/Salah tiap pernyataan.");
+KX.forEach(function(x){
+ var d=C(x.n,x.q),cks=[],sels=[];
+ if(!x.r){
+  x.o.forEach(function(t,j){var l=document.createElement("label");l.className="ck";l.innerHTML='<input type="checkbox"> '+letter(j)+". "+t;d.appendChild(l);cks.push(l.firstChild);});
+ }else{
+  x.r.forEach(function(t,j){var r=document.createElement("div");r.className="row";r.innerHTML='<span>'+letter(j).toLowerCase()+". "+t+'</span><select><option value="">\u2014</option><option value="0">Benar</option><option value="1">Salah</option></select>';d.appendChild(r);sels.push(r.querySelector("select"));});
+ }
+ var b=document.createElement("button");b.textContent="Periksa";d.appendChild(b);
+ var f=document.createElement("div");f.className="fb";d.appendChild(f);
+ b.onclick=function(){
+  var ok,ans;
+  if(!x.r){
+   var got=[];cks.forEach(function(c,j){if(c.checked)got.push(j);});
+   ok=got.join()===x.a.join();ans=x.a.map(function(j){return letter(j);}).join(", ");
+  }else{
+   ok=sels.every(function(s,j){return s.value!==""&&+s.value===x.a[j];});
+   ans=x.a.map(function(v,j){return letter(j).toLowerCase()+"-"+BS[v];}).join(", ");
+  }
+  res[x.n]=ok;upd();
+  f.innerHTML=ok?'<span class="ok">Benar!</span>':'<span class="no">Belum tepat.</span> Jawaban: <b>'+ans+'</b>';
+ };
+});
+H("Menjodohkan (37\u201340)","Pilih huruf pasangan yang sesuai. Huruf boleh dipakai lebih dari sekali.");
+MJ.forEach(function(x){
+ var d=C(x.n,x.q),sels=[];
+ var ol=document.createElement("div");ol.className="opts";ol.innerHTML=x.o.map(function(t,j){return letter(j)+". "+t;}).join("<br>");
+ x.r.forEach(function(t,j){var r=document.createElement("div");r.className="row";var op='<option value="">\u2014</option>'+x.o.map(function(_,k){return '<option value="'+k+'">'+letter(k)+'</option>';}).join("");r.innerHTML='<span>'+(j+1)+". "+t+'</span><select>'+op+'</select>';d.appendChild(r);sels.push(r.querySelector("select"));});
+ d.appendChild(ol);
+ var b=document.createElement("button");b.textContent="Periksa";d.appendChild(b);
+ var f=document.createElement("div");f.className="fb";d.appendChild(f);
+ b.onclick=function(){
+  var ok=sels.every(function(s,j){return s.value!==""&&+s.value===x.a[j];});
+  res[x.n]=ok;upd();
+  f.innerHTML=ok?'<span class="ok">Benar semua!</span>':'<span class="no">Belum tepat.</span> Jawaban: <b>'+x.a.map(function(v,j){return (j+1)+"-"+letter(v);}).join(", ")+'</b>';
+ };
+});
+H("Isian Singkat (41\u201345)","Ketik jawaban singkat.");
+I.forEach(function(x,i){
+ var d=C(x.n,x.q);
+ d.insertAdjacentHTML("beforeend",'<input type="text" id="i'+i+'" placeholder="Jawabanmu" autocomplete="off"><button id="b'+i+'">Periksa</button><div class="fb" id="f'+i+'"></div>');
+ document.getElementById("b"+i).onclick=function(){
+  var v=norm(document.getElementById("i"+i).value),f=document.getElementById("f"+i);
+  if(!v){f.innerHTML="";return;}
+  var ok=x.a.some(function(a){return norm(a)===v;});
+  res[x.n]=ok;upd();
+  if(ok)f.innerHTML='<span class="ok">Benar!</span>';
+  else{f.innerHTML='<span class="no">Belum tepat.</span> <a href="#" id="s'+i+'">Lihat jawaban</a>';
+   document.getElementById("s"+i).onclick=function(e){e.preventDefault();f.innerHTML='Jawaban: <b>'+x.k+'</b>';};}
+ };
+});
+H("Uraian (46\u201350)","Tulis jawabanmu, lalu tekan \u201cLihat kunci\u201d. Kata kunci yang ada di jawabanmu ditandai.");
+U.forEach(function(x,i){
+ var d=C(x.n,x.q);
+ d.insertAdjacentHTML("beforeend",'<textarea id="u'+i+'" placeholder="Tulis jawabanmu di sini"></textarea><button class="g" id="k'+i+'">Lihat kunci</button><div id="r'+i+'"></div>');
+ document.getElementById("k"+i).onclick=function(){
+  var t=norm(document.getElementById("u"+i).value);
+  var h=x.k.map(function(w){var y=t.indexOf(norm(w))>-1;return '<span class="'+(y?"ok":"no")+'">'+(y?"\u2713 ":"\u2717 ")+w+'</span>';}).join(" &nbsp; ");
+  var c=x.k.filter(function(w){return t.indexOf(norm(w))>-1;}).length;
+  document.getElementById("r"+i).innerHTML='<div class="fb">Kata kunci: '+h+'<br>Ditemukan '+c+' dari '+x.k.length+'.</div><div class="key">'+x.a+'</div>';
+ };
+});
+upd();
+</script>
+</body>
+</html>
